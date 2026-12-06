@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Umjetna inteligencija – Fakultetski projekt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+    <h1>Umjetna inteligencija</h1>
+    <p>Vizualni prikaz dubokog neuronskog modela</p>
+</header>
+<nav class="navbar">
+    <a href="#model">AI model</a>
+    <a href="#funkcije">Aktivacijske funkcije</a>
+    <a href="#legenda">Legenda</a>
+    <a href="#zakljucak">Zaključak</a>
+</nav>
+<section id="model" class="section">
+    <h2>Duboka neuronska mreža (Deep Learning)</h2>
+		<section id="objasnjenje" class="section">
+    <h2>Objašnjenje rada neuronske mreže</h2>
+    <p>
+        Prikazani model predstavlja duboku neuronsku mrežu sastavljenu od
+        ulaznog sloja, dva skrivena sloja i izlaznog sloja.
+        Svaki krug u dijagramu predstavlja neuron, dok linije između njih
+        predstavljaju veze s pripadajućim težinama.
+    </p>
+    <p>
+        Ulazni sloj prima numeričke podatke koji se množe s težinama veza
+        i zbrajaju unutar svakog neurona. Dobivena vrijednost prolazi kroz
+        aktivacijsku funkciju, čime se uvodi nelinearnost u model i omogućuje
+        učenje složenih odnosa među podacima.
+    </p>
+    <p>
+        U skrivenim slojevima koristi se ReLU aktivacijska funkcija zbog
+        učinkovitosti i brže konvergencije modela, dok izlazni sloj koristi
+        Softmax funkciju kako bi generirao vjerojatnosnu raspodjelu izlaznih
+        klasa.
+    </p>
+    <p>
+        Različite boje i debljine linija vizualno prikazuju jačinu težina
+        između neurona, dok animacije simuliraju protok podataka kroz mrežu.
+        Interakcije na prelazak mišem omogućuju dodatno naglašavanje
+        pojedinih neurona i veza.
+    </p>
+    <p>
+        Cijeli model izrađen je korištenjem SVG elemenata i CSS animacija,
+        bez upotrebe JavaScripta, čime je osigurana potpuna preglednost,
+        stabilnost i akademska čistoća implementacije.
+    </p>
+</section>
+    <svg class="neural-ultimate" viewBox="0 0 960 440">
+        <g class="links">
+            <line class="w1" x1="120" y1="80"  x2="340" y2="60"/>
+            <line class="w2" x1="120" y1="80"  x2="340" y2="160"/>
+            <line class="w3" x1="120" y1="80"  x2="340" y2="260"/>
+            <line class="w2" x1="120" y1="220" x2="340" y2="60"/>
+            <line class="w3" x1="120" y1="220" x2="340" y2="160"/>
+            <line class="w1" x1="120" y1="220" x2="340" y2="260"/>
+            <line class="w3" x1="120" y1="360" x2="340" y2="60"/>
+            <line class="w1" x1="120" y1="360" x2="340" y2="160"/>
+            <line class="w2" x1="120" y1="360" x2="340" y2="260"/>
+            <line class="w2" x1="340" y1="60"  x2="560" y2="120"/>
+            <line class="w3" x1="340" y1="160" x2="560" y2="120"/>
+            <line class="w1" x1="340" y1="260" x2="560" y2="120"/>
+            <line class="w1" x1="340" y1="60"  x2="560" y2="260"/>
+            <line class="w2" x1="340" y1="160" x2="560" y2="260"/>
+            <line class="w3" x1="340" y1="260" x2="560" y2="260"/>
+            <line class="w3" x1="560" y1="120" x2="800" y2="200"/>
+            <line class="w2" x1="560" y1="260" x2="800" y2="200"/>
+        </g>
+        <g class="layer input">
+            <circle cx="120" cy="80"  r="16"/>
+            <circle cx="120" cy="220" r="16"/>
+            <circle cx="120" cy="360" r="16"/>
+        </g>
+        <g class="layer hidden relu">
+            <circle cx="340" cy="60"  r="18"/>
+            <circle cx="340" cy="160" r="18"/>
+            <circle cx="340" cy="260" r="18"/>
+        </g>
+        <g class="layer hidden relu">
+            <circle cx="560" cy="120" r="20"/>
+            <circle cx="560" cy="260" r="20"/>
+        </g>
+        <g class="layer output softmax">
+            <circle cx="800" cy="200" r="26"/>
+        </g>
+    </svg>
+</section>
+<section id="funkcije" class="section">
+    <h2>Aktivacijske funkcije neuronskih mreža</h2>
+    <p class="theory">
+        Aktivacijske funkcije uvode nelinearnost u neuronske mreže te omogućuju
+        učenje složenih odnosa između podataka.
+    </p>
+    <div class="functions-advanced">
+        <div class="func-card relu">
+            <h3>ReLU</h3>
+            <p class="formula">f(x) = max(0, x)</p>
+            <svg viewBox="0 0 200 120">
+                <line x1="20" y1="100" x2="180" y2="100"/>
+                <line x1="20" y1="20" x2="20" y2="100"/>
+                <polyline points="20,100 80,100 180,20"/>
+            </svg>
+            <p class="desc">Najčešća funkcija u skrivenim slojevima.</p>
+        </div>
+        <div class="func-card leaky">
+            <h3>Leaky ReLU</h3>
+            <p class="formula">f(x) = max(0.01x, x)</p>
+            <svg viewBox="0 0 200 120">
+                <line x1="20" y1="100" x2="180" y2="100"/>
+                <line x1="20" y1="20" x2="20" y2="100"/>
+                <polyline points="20,90 80,100 180,20"/>
+            </svg>
+            <p class="desc">Smanjuje problem mrtvih neurona.</p>
+        </div>
+        <div class="func-card sigmoid">
+            <h3>Sigmoid</h3>
+            <p class="formula">1 / (1 + e<sup>-x</sup>)</p>
+            <svg viewBox="0 0 200 120">
+                <line x1="20" y1="100" x2="180" y2="100"/>
+                <line x1="20" y1="20" x2="20" y2="100"/>
+                <path d="M20 80 C 60 80, 80 40, 120 40 C 160 40, 180 20, 180 20"/>
+            </svg>
+            <p class="desc">Koristi se u binarnoj klasifikaciji.</p>
+        </div>
+        <div class="func-card tanh">
+            <h3>Tanh</h3>
+            <p class="formula">tanh(x)</p>
+            <svg viewBox="0 0 200 120">
+                <line x1="20" y1="60" x2="180" y2="60"/>
+                <line x1="100" y1="20" x2="100" y2="100"/>
+                <path d="M20 80 C 60 100, 140 20, 180 40"/>
+            </svg>
+            <p class="desc">Izlaz u rasponu [-1,1].</p>
+        </div>
+        <div class="func-card softmax">
+            <h3>Softmax</h3>
+            <p class="formula">e<sup>xᵢ</sup> / Σe<sup>xⱼ</sup></p>
+            <svg viewBox="0 0 200 120">
+                <rect x="40" y="50" width="20" height="50"/>
+                <rect x="80" y="30" width="20" height="70"/>
+                <rect x="120" y="60" width="20" height="40"/>
+            </svg>
+            <p class="desc">Vjerojatnosna klasifikacija.</p>
+        </div>
+    </div>
+</section>
+
+<section id="legenda" class="section">
+    <h2>Legenda</h2>
+    <ul class="legend">
+        <li><span class="dot input"></span> Ulazni sloj</li>
+        <li><span class="dot hidden"></span> Skriveni sloj
+        <li><span class="dot output"></span> Izlazni sloj</li>
+    </ul>
+</section>
+<section id="zakljucak" class="section">
+    <h2>Zaključak</h2>
+    <p>Umjetna inteligencija (AI) predstavlja jedno od ključnih područja suvremenog računarstva, s kontinuiranim rastom primjene u znanstvenim, industrijskim i društvenim sustavima.</p>
+<p>Razvoj dubokih neuronskih mreža omogućio je modelima sposobnost učenja iz velikih skupova podataka, prepoznavanja složenih obrazaca i donošenja odluka u uvjetima nesigurnosti. Takvi sustavi danas čine temelj naprednih aplikacija u području računalnog vida, obrade prirodnog jezika i autonomnih sustava.</p>
+<p>U ovom radu prikazan je vizualni model duboke neuronske mreže s naglaskom na strukturu slojeva, protok podataka i ulogu težina veza među neuronima. Korištenjem grafičke vizualizacije omogućeno je jasnije razumijevanje procesa propagacije signala kroz mrežu, kao i značaja aktivacijskih funkcija u modeliranju nelinearnog ponašanja sustava. Takav pristup olakšava interpretaciju rada neuronskih mreža te doprinosi boljem razumijevanju njihovih ograničenja i prednosti.</p>
+<p>Poseban naglasak stavljen je na etičke i društvene aspekte umjetne inteligencije. Kako AI sustavi sve češće sudjeluju u donošenju odluka s izravnim utjecajem na pojedince, nužno je osigurati transparentnost algoritama, smanjenje pristranosti te zaštitu privatnosti korisnika. Ovi izazovi zahtijevaju interdisciplinarni pristup koji uključuje tehničke, pravne i etičke perspektive.</p>
+<p>Budući razvoj umjetne inteligencije usmjeren je prema stvaranju robusnijih, objašnjivih i energetski učinkovitijih modela, kao i prema integraciji AI sustava u kritične infrastrukture i svakodnevne procese. Istraživanja u području objašnjive umjetne inteligencije (Explainable AI – XAI), samonadziranog učenja i hibridnih modela predstavljaju ključne smjerove budućeg napretka [1], [2]. U tom kontekstu, odgovoran razvoj i primjena umjetne inteligencije ostaju presudni za njezinu dugoročnu prihvatljivost i korist za društvo.</p>
+</section>
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h3>O radu</h3>
+            <p>
+                Ovaj projekt predstavlja vizualni i teorijski prikaz
+                dubokih neuronskih mreža i aktivacijskih funkcija
+                u kontekstu suvremene umjetne inteligencije.
+            </p>
+        </div>
+        <div class="footer-col">
+            <h3>Akademski podaci</h3>
+            <ul>
+                <li><strong>Predmet:</strong> Umjetna inteligencija</li>
+                <li><strong>Tip rada:</strong> Fakultetski projekt</li>
+                <li><strong>Godina:</strong> 2026</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Tehnologije</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3 (SVG, Animacije)</li>
+                <li>Bez JavaScripta</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            © 2026 • Fakultetski projekt • Umjetna inteligencija  
+            <br>
+            Izrađeno u skladu s IEEE stilom
+        </p>
+    </div>
+</footer>
+</body>
+</html>

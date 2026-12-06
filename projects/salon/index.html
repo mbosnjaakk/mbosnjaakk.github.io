@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Salon vjenčanica - Vaš dan iz snova počinje ovdje">
+  <meta name="keywords" content="vjenčanice, vjenčanja, salon, moda, vjenčani salon">
+  <meta name="author" content="Salon Vjenčanica">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon Vjenčanica 💍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #e0f7fa, #e8f5e9);
+      color: #333;
+    }
+
+    header {
+      background-color: #80deea;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      background-color: #4db6ac;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #00796b;
+    }
+
+    .main-content {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    section {
+      flex: 2;
+      padding: 20px;
+    }
+
+    aside {
+      flex: 1;
+      padding: 20px;
+      background-color: #b2dfdb;
+    }
+
+    article {
+      margin-bottom: 20px;
+      background-color: #ffffffc0;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px #ccc;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 30%;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type="submit"] {
+      background-color: #00796b;
+      color: white;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #004d40;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #00796b;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #4db6ac;
+      color: white;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💍 Salon Vjenčanica "Bella Donna"</h1>
+    <p>✨ Vaš san postaje stvarnost ✨</p>
+  </header>
+
+  <nav>
+    <a href="#ponuda">Ponuda</a>
+    <a href="#galerija">Galerija</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+
+  <div class="main-content">
+    <section>
+      <article id="ponuda">
+        <h2>Naša ponuda 👗</h2>
+        <ul>
+          <li>Vjenčanice svih veličina i stilova</li>
+          <li>Haljine za djeveruše</li>
+          <li>Muški smokinzi</li>
+          <li>Dodatna oprema (velovi, cipele, nakit)</li>
+        </ul>
+      </article>
+
+      <article id="galerija">
+        <h2>Galerija slika 📸</h2>
+        <div class="gallery">
+          <img src="images/vjencanica 1.jpeg" alt="Vjenčanica 1">
+          <img src="images/vjencanica 2.jpeg" alt="Vjenčanica 2">
+          <img src="images/vjencanica 3.jpeg" alt="Vjenčanica 3">
+          <img src="images/vjencanica 4.jpeg" alt="Vjenčanica 4">
+          <img src="images/vjencanica 5.jpeg" alt="Vjenčanica 5">
+          <img src="images/vjencanica 6.jpeg" alt="Vjenčanica 6">
+        </div>
+      </article>
+
+      <article>
+        <h2>Cjenik 💶</h2>
+        <table>
+          <tr>
+            <th>Usluga</th>
+            <th>Cijena</th>
+          </tr>
+          <tr>
+            <td>Iznajmljivanje vjenčanice</td>
+            <td>od 150 €</td>
+          </tr>
+          <tr>
+            <td>Haljine za djeveruše</td>
+            <td>od 80 €</td>
+          </tr>
+          <tr>
+            <td>Pribor i dodaci</td>
+            <td>od 20 €</td>
+          </tr>
+        </table>
+      </article>
+    </section>
+
+    <aside>
+      <h3>📅 Radno vrijeme</h3>
+      <ul>
+        <li>Pon - Pet: 09:00 - 19:00</li>
+        <li>Subota: 10:00 - 16:00</li>
+        <li>Nedjelja: Zatvoreno ❌</li>
+      </ul>
+
+      <h3>📍 Lokacija</h3>
+      <p>Trg bana Jelačića 1,<br>Zagreb, Hrvatska</p>
+      <div style="width: 100%; height: 250px; margin-top: 10px;">
+        <iframe
+          width="100%"
+          height="100%"
+          frameborder="0"
+          style="border:0"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2781.541630232423!2d15.9735323155694!3d45.81289717910692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765d6d79d5d9b27%3A0xf2e2d5d5d96a45ef!2sTrg%20bana%20Josipa%20Jela%C4%8Di%C4%87a%2C%2010000%2C%20Zagreb!5e0!3m2!1shr!2shr!4v1681930400000!5m2!1shr!2shr"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </aside>
+  </div>
+
+  <section id="kontakt">
+    <h2 style="text-align: center;">Kontaktirajte nas ✉️</h2>
+    <form>
+      <label for="ime">Ime i prezime:</label>
+      <input type="text" id="ime" name="ime" placeholder="Vaše ime" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Vaš email" required>
+
+      <label for="poruka">Poruka:</label>
+      <textarea id="poruka" name="poruka" placeholder="Vaša poruka..." rows="5" required></textarea>
+
+      <input type="submit" value="Pošalji poruku">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Salon Vjenčanica "Bella Donna" | Izrada: ❤️ MIRNA</p>
+  </footer>
+
+</body>
+</html>

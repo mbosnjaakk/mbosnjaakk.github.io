@@ -1,0 +1,63 @@
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace NIOP
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            /*int broj = 7;
+            double vrijednost = broj;
+            Console.WriteLine("ovo je vrijednost int i double varijable: " + broj, +vrijednost);
+
+            double broj = 50.85;
+            int a= (int)broj;
+            Console.WriteLine("originalni broj iznosi: " + broj);
+            Console.WriteLine("novi int iznosi: " + a);
+
+            string tekst = "Bošnjak";
+            char znak = 'k';
+            var n= tekst.IndexOf(znak);
+            Console.WriteLine(n+1);
+
+            Console.WriteLine("Unesi neku riječ: ");
+            string tekst = Console.ReadLine();
+            var n= tekst.IndexOf('a');
+            Console.WriteLine(n+1);
+
+            int broj=93;
+            if(broj >0)
+            {
+                Console.WriteLine("broj je pozitivan");
+            }
+            if (broj < 0)
+            {
+                Console.WriteLine("broj je negativan");
+            }
+            if (broj == 0)
+            {
+                Console.WriteLine("broj je jednak nuli");
+            }
+
+            int godine = 29;
+            if (godine < 18)
+            {
+                Console.WriteLine("Osoba je maloljetna: " + godine);
+            }
+            if (godine > 18)
+            {
+                Console.WriteLine("Osoba je punoljetna: " + godine);
+            }
+
+            int broj = 998;
+            if (broj % 5==0)
+            {
+                Console.WriteLine("Broj je djeljiv s 5");
+            }
+            if (broj % 5 != 0)
+            {
+                Console.WriteLine("Broj nije djeljiv s 5");
+            }*/
+        }
+    }
+}

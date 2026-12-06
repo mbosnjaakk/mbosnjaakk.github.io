@@ -1,0 +1,40 @@
+<?php
+require_once 'config.php';
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header('Location: index.php');
+    exit;
+}
+
+$name = trim($_POST['name'] ?? '');
+$email = trim($_POST['email'] ?? '');
+$password = $_POST['password'] ?? '';
+$role = $_POST['role'] === 'admin' ? 'admin' : 'user';
+
+if (!$name || !$email || !$password) {
+    $_SESSION['register_error'] = 'Please fill in all fields.';
+    header('Location: index.php');
+    exit;
+}
+
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $_SESSION['register_error'] = 'Please enter a valid email address.';
+    header('Location: index.php');
+    exit;
+}
+
+$stmt = $pdo->prepare('SELECT id FROM users WHERE email = ?');
+$stmt->execute([$email]);
+if ($stmt->fetch()) {
+    $_SESSION['register_error'] = 'Email is already registered.';
+    header('Location: index.php');
+    exit;
+}
+
+$hash = password_hash($password, PASSWORD_DEFAULT);
+$stmt = $pdo->prepare('INSERT INTO users (name, email, password, role) VALUES (?, ?, ?, ?)');
+$stmt->execute([$name, $email, $hash, $role]);
+
+$_SESSION['success'] = 'Registration successful. Please log in.';
+header('Location: index.php');
+exit;
